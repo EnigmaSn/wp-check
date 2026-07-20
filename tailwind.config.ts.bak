@@ -1,0 +1,9 @@
+import type { Config } from 'tailwindcss';
+
+export default {
+  content: {
+    files: [
+      './src/**/*.tsx',
+    ],
+  },
+} satisfies Config;
