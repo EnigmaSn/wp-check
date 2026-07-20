@@ -42,13 +42,7 @@ const nextConfig: NextConfig = {
 
   // API rewrites for WordPress
   async rewrites() {
-    return [
-      // Forward specific API routes to WordPress if needed
-      // {
-      //   source: '/wp-api/:path*',
-      //   destination: 'https://your-wp-site.com/wp-json/:path*',
-      // },
-    ];
+    return [];
   },
 
   reactStrictMode: true,
